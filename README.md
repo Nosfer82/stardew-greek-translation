@@ -2,6 +2,8 @@
 
 Ανεπίσημη, δωρεάν ελληνική μετάφραση για το **Stardew Valley**. Προσθέτει τα **Ελληνικά** στις γλώσσες του παιχνιδιού, με ελληνικά γράμματα στις γραμματοσειρές του.
 
+**[⬇️ Κατέβασε το mod / Download (v0.3.0-beta, .zip)](https://github.com/Nosfer82/stardew-greek-translation/releases/download/v0.3.0-beta/StardewGreek-0.3.0-beta.zip)**
+
 *English version below ↓*
 
 > [!WARNING]
