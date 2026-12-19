@@ -1,0 +1,22 @@
+{
+  "RandomNegativeItemNoun": "σκουπίδια#σαβούρα#αηδίες#σαβούρες#πράγματα για πέταμα",
+  "RandomPositiveAdjective_Child": "φοβερό#τέλειο#φανταστικό#πολύ ωραίο#σούπερ#καταπληκτικό",
+  "RandomPositiveAdjective_AdultMale": "ενδιαφέρον#συναρπαστικό#ωραίο#διασκεδαστικό#υπέροχο#φοβερό",
+  "RandomPositiveAdjective_AdultFemale": "θαυμάσιο#εκπληκτικό#συγκινητικό#μαγικό#απίστευτο#πανέμορφο#αναζωογονητικό#απολαυστικό",
+  "RandomPositiveAdjective_PlaceOrEvent": "θαυμάσιο#εκπληκτικό#συγκινητικό#μαγικό#απίστευτο#πανέμορφο#αναζωογονητικό#απολαυστικό",
+  "RandomDeliciousAdjective": "νόστιμο#λαχταριστό#θαυμάσιο#ικανοποιητικό#χορταστικό#πεντανόστιμο#ορεκτικό#απολαυστικό",
+  "RandomDeliciousAdjective_Child": "μιαμ μιαμ",
+  "RandomNegativeFoodAdjective_Child": "μπλιαχ",
+  "RandomNegativeFoodAdjective_Polite": "...ενδιαφέρον#...ιδιαίτερο#...διαφορετικό#...πρωτότυπο",
+  "RandomNegativeFoodAdjective": "αηδιαστικό#μπλιαχ#απεχθές#αποκρουστικό#εμετικό#απαίσιο#σιχαμερό#αηδιαστικό#βρώμικο#φρικτό#σαπισμένο",
+  "RandomSlightlyPositiveFoodAdjective": "υποφερτό#καλό#φαγώσιμο",
+  "ChildTerm_Male": "αγόρι",
+  "ChildTerm_Female": "κορίτσι",
+  "Pronoun_Male": "αυτόν",
+  "Pronoun_Female": "αυτήν",
+  "QuestionDialogue_Yes": "Ναι",
+  "QuestionDialogue_No": "Όχι",
+  "GenericPlayerTerm": "αγρότης",
+  "Possessive_Pronoun_Male": "του",
+  "Possessive_Pronoun_Female": "της"
+}

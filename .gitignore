@@ -1,0 +1,21 @@
+# The game's own text and fonts: extract them from your own copy, never commit them
+/text-en/
+/fonts-en/
+# Third-party installer
+/smapi-4.5.2/
+# Build output
+bin/
+obj/
+*.dll
+/greek-mod-build/
+/release/
+# Translator working data (contains the English text) and logs
+/translator/batch/
+/translator/review/
+*.log
+/translator/log-*.txt
+__pycache__/
+# Keys and private notes
+*.key
+.env
+/NEXT.md

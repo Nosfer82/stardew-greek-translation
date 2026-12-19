@@ -1,0 +1,4 @@
+* text=auto
+text-el/** -text linguist-detectable=false
+*.xnb binary
+*.png binary
