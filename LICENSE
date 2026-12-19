@@ -4,7 +4,7 @@ Copyright (c) 2026 Nosfer82
 This repository contains two kinds of material under two licenses.
 
 -------------------------------------------------------------------------------
-1. Translation (text-el/, translator/manual.json, translator/glossary.txt)
+1. Translation (StardewGreek/translations/)
 -------------------------------------------------------------------------------
 
 The Greek wording is licensed under the Creative Commons
@@ -14,8 +14,7 @@ Attribution-NonCommercial-ShareAlike 4.0 International License
 Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
 -------------------------------------------------------------------------------
-2. Code (greek-mod/src/, fonttool/, textdump-tool/, xnbdecompress/,
-   translator/*.py, *.ps1)
+2. Mod code (StardewGreek/GreekTranslation.dll)
 -------------------------------------------------------------------------------
 
 MIT License
@@ -44,7 +43,7 @@ Not covered by these licenses
 
 Stardew Valley, its story, characters, text and art belong to ConcernedApe.
 The translation is based on the game's text and keeps its event commands and
-some untranslated names and lines. The font files in greek-mod/assets/ extend
+some untranslated names and lines. The font files in StardewGreek/assets/ extend
 the game's own fonts: their Latin letters come from the game. The licenses
 above give no rights to any of that material.
 

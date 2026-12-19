@@ -5,7 +5,7 @@
 *English version below ↓*
 
 > [!WARNING]
-> **Δοκιμαστική έκδοση (beta).** Δεν υπάρχει ακόμη έτοιμο αρχείο για κατέβασμα: εδώ είναι προς το παρόν ο κώδικας και τα κείμενα. Η πρώτη έκδοση θα βγει στα [Releases](../../releases) όταν ολοκληρωθεί ο έλεγχος μέσα στο παιχνίδι.
+> **Δοκιμαστική έκδοση (beta).** Δεν έχει ελεγχθεί ακόμη όλο το παιχνίδι στην οθόνη. Κράτα ένα αντίγραφο των saves σου και ανέφερε ό,τι δεις λάθος.
 
 > [!NOTE]
 > Η μετάφραση έγινε με **τεχνητή νοημοσύνη (Gemini)** και αυτόματους ελέγχους, με λίγες γραμμές γραμμένες ξεχωριστά. Δεν έχει διαβαστεί ολόκληρη από άνθρωπο, οπότε θα υπάρχουν λάθη. Οι διορθώσεις είναι ευπρόσδεκτες.
@@ -19,10 +19,11 @@
 | **Μεταφρασμένα** | Διάλογοι, σκηνές, φεστιβάλ, γράμματα, μενού, αντικείμενα (περίπου 12.900 κείμενα) |
 | **Στα αγγλικά ακόμη** | Τηλεόραση, αποστολές, μπότες, καπέλα, τέρατα, επιτεύγματα, μυστικές σημειώσεις, εικόνες με κείμενο |
 
-## 🛠️ Εγκατάσταση (όταν βγει η πρώτη έκδοση)
+## 🛠️ Εγκατάσταση
 
 1. Εγκατάστησε το [SMAPI](https://smapi.io).
-2. Κατέβασε το `.zip` από τα **[Releases](../../releases)** και αποσυμπίεσέ το στον φάκελο `Mods` του παιχνιδιού.
+2. Κατέβασε το `.zip` από τα **[Releases](../../releases)** και αποσυμπίεσέ το στον φάκελο `Mods` του παιχνιδιού
+   (θα πρέπει να βλέπεις `Mods\StardewGreek\manifest.json`).
 3. Άνοιξε το παιχνίδι μέσω SMAPI, πάτησε το κουμπί γλώσσας στην αρχική οθόνη και διάλεξε **Ελληνικά**.
 
 **Απεγκατάσταση:** άλλαξε τη γλώσσα του παιχνιδιού και σβήσε τον φάκελο `StardewGreek` από το `Mods`.
@@ -35,7 +36,7 @@
 
 ## 🐞 Αναφορά προβλημάτων
 
-Άνοιξε ένα **[Issue](../../issues)** και γράψε τι λέει το κείμενο, πού το είδες, τι θα έπρεπε να λέει και την έκδοση του παιχνιδιού. Όλα τα κείμενα βρίσκονται στον φάκελο [`text-el`](text-el).
+Άνοιξε ένα **[Issue](../../issues)** και γράψε τι λέει το κείμενο, πού το είδες, τι θα έπρεπε να λέει και την έκδοση του παιχνιδιού. Όλα τα κείμενα βρίσκονται στον φάκελο [`StardewGreek/translations`](StardewGreek/translations).
 
 ---
 
@@ -44,7 +45,7 @@
 An unofficial, free **Greek translation** mod for **Stardew Valley**. It adds **Ελληνικά** to the game's languages, with Greek letters in the game's fonts.
 
 > [!WARNING]
-> **Beta.** There is no ready-made download yet, only the source and the text. The first version will appear in [Releases](../../releases) once it has been checked in the game.
+> **Beta.** Not all of the game has been checked on screen yet. Keep a backup of your saves and please report anything wrong.
 
 > [!NOTE]
 > The text was translated by **AI (Gemini)** with automatic checks, plus a few separately written lines. It has not been fully proofread by a person, so expect mistakes. Corrections are welcome.
@@ -53,44 +54,17 @@ An unofficial, free **Greek translation** mod for **Stardew Valley**. It adds **
 
 **Translated:** dialogue, events, festivals, mail, menus and items (about 12,900 texts). **Still in English:** TV, quests, boots, hats, monsters, achievements, secret notes and images that contain text.
 
-**Install (once released):** install SMAPI, extract the `.zip` from [Releases](../../releases) into the game's `Mods` folder, start the game through SMAPI and pick **Ελληνικά** with the language button on the title screen.
+**Install:** install SMAPI, extract the `.zip` from [Releases](../../releases) into the game's `Mods` folder (you should see `Mods\StardewGreek\manifest.json`), start the game through SMAPI and pick **Ελληνικά** with the language button on the title screen.
 
 **Uninstall:** switch the game to another language, then delete `StardewGreek` from `Mods`.
 
 **Known issues:** slash gender forms ("Αγαπητέ/ή") in mail and menus; a few names are spelled inconsistently; after switching back to English some Greek may remain until you restart the game.
 
-## 🧰 For contributors
-
-| Path | What it is |
-|---|---|
-| `text-el/` | The Greek text, one JSON file per game file |
-| `greek-mod/` | The SMAPI mod: source, manifest, fonts, language button |
-| `build.ps1`, `deploy.ps1` | Compile the mod; copy it into the game |
-| `translator/` | `translate.py`, `batch_translate.py` (Gemini Batch API), `review.py` (checks), `fix_pass.py`, `manual.json` + `apply_manual.py` (separately written lines), `glossary.txt` |
-| `fonttool/` | Font builder and the drawn Greek letters (`greek_glyphs.txt`) |
-| `textdump-tool/`, `xnbdecompress/` | Extract the game's text; unpack its fonts |
-
-Build and install (Windows, .NET SDK, SMAPI installed):
-
-```powershell
-$env:STARDEW_DIR = "C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley"
-.\build.ps1
-.\deploy.ps1
-```
-
-The original English text and font files are **not** in this repository. The translator and `review.py` need the text in `text-en/`, which you extract from your own copy of the game:
-
-```powershell
-dotnet run --project textdump-tool -p:GameDir="$env:STARDEW_DIR" -- "$env:STARDEW_DIR" text-en
-```
-
-`review.py` also needs the character lists that the font builder writes to `greek-mod-build/`. The translator reads a Gemini key from `GEMINI_API_KEY` or from a file named in `GEMINI_KEY_FILE`.
-
 ## ⚖️ Disclaimer & license
 
 This is an unofficial fan-made mod. It is **not** made, endorsed or supported by ConcernedApe, and it needs your own copy of the game. Stardew Valley and its text, characters and art belong to ConcernedApe. The mod is free and must not be sold.
 
-- Greek translation: **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)**
-- Code: **MIT**
+- Greek translation (`StardewGreek/translations/`): **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)**
+- Mod code (`GreekTranslation.dll`): **MIT**
 
 The font files contain the game's own Latin letters, which neither license covers. See [LICENSE](LICENSE).
