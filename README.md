@@ -4,7 +4,14 @@
 
 **[⬇️ Κατέβασε το mod / Download (v0.3.0-beta, .zip)](https://github.com/Nosfer82/stardew-greek-translation/releases/download/v0.3.0-beta/StardewGreek-0.3.0-beta.zip)**
 
+Υπάρχει και στο / Also on **[Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/57323)**
+
 *English version below ↓*
+
+| | |
+|---|---|
+| ![Επιλογή γλώσσας / Language menu](screenshots/1-language-menu.png) | ![Τηλεόραση / TV menu](screenshots/2-tv-menu.png) |
+| ![Διάλογος / Dialogue](screenshots/3-dialogue.png) | ![Γράμμα / Letter](screenshots/4-letter.png) |
 
 > [!WARNING]
 > **Δοκιμαστική έκδοση (beta).** Δεν έχει ελεγχθεί ακόμη όλο το παιχνίδι στην οθόνη. Κράτα ένα αντίγραφο των saves σου και ανέφερε ό,τι δεις λάθος.
