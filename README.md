@@ -47,6 +47,10 @@
 
 Άνοιξε ένα **[Issue](../../issues)** και γράψε τι λέει το κείμενο, πού το είδες, τι θα έπρεπε να λέει και την έκδοση του παιχνιδιού. Όλα τα κείμενα βρίσκονται στον φάκελο [`StardewGreek/translations`](StardewGreek/translations).
 
+## ☕ Υποστήριξη
+
+Το mod είναι και θα μείνει δωρεάν. Αν σου άρεσε και θέλεις να στηρίξεις τη δουλειά μου, μπορείς να κάνεις μια προαιρετική δωρεά μέσω **[PayPal](https://paypal.me/lampakis)**. Ευχαριστώ!
+
 ---
 
 # 🇬🇧 English
@@ -68,6 +72,10 @@ An unofficial, free **Greek translation** mod for **Stardew Valley**. It adds **
 **Uninstall:** switch the game to another language, then delete `StardewGreek` from `Mods`.
 
 **Known issues:** slash gender forms ("Αγαπητέ/ή") in mail and menus; a few names are spelled inconsistently; after switching back to English some Greek may remain until you restart the game.
+
+### ☕ Support
+
+The mod is free and will stay free. If you like it and want to support my work, you can make an optional donation through **[PayPal](https://paypal.me/lampakis)**. Thank you!
 
 ## ⚖️ Disclaimer & license
 
