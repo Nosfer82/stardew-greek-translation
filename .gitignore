@@ -1,0 +1,13 @@
+# Build output
+bin/
+obj/
+.vs/
+*.user
+
+# Packages
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
