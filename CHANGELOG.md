@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.0
+- First regular release, no longer marked beta. Same texts and images as 0.4.0-beta.
+
 ## 0.4.0-beta
 - Now in Greek: quests, TV shows, hats, boots, monsters, gift reactions, bundles, achievements and secret notes.
 - Greek text on images: title buttons, on-screen help, controller maps, billboard, JojaMart form, town and festival signs.

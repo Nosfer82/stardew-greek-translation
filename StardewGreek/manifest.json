@@ -1,7 +1,7 @@
 {
   "Name": "Ελληνικά - Greek Translation",
   "Author": "Nosfer82",
-  "Version": "0.4.0-beta",
+  "Version": "0.4.0",
   "Description": "Adds Greek (Ελληνικά) as a game language: Greek fonts plus dialogue, events, festivals, mail, quests, TV, menus, items and images.",
   "UniqueID": "Nosfer82.StardewGreek",
   "EntryDll": "GreekTranslation.dll",

@@ -2,7 +2,7 @@
 
 Ανεπίσημη, δωρεάν ελληνική μετάφραση για το **Stardew Valley**. Προσθέτει τα **Ελληνικά** στις γλώσσες του παιχνιδιού, με ελληνικά γράμματα στις γραμματοσειρές του.
 
-**[⬇️ Κατέβασε το mod / Download (v0.4.0-beta, .zip)](https://github.com/Nosfer82/stardew-greek-translation/releases/download/v0.4.0-beta/StardewGreek-0.4.0-beta.zip)**
+**[⬇️ Κατέβασε το mod / Download (v0.4.0, .zip)](https://github.com/Nosfer82/stardew-greek-translation/releases/download/v0.4.0/StardewGreek-0.4.0.zip)**
 
 Υπάρχει και στο / Also on **[Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/57323)**
 
@@ -16,7 +16,7 @@
 | ![Διάλογος / Dialogue](screenshots/3-dialogue.png) | ![Γράμμα / Letter](screenshots/4-letter.png) |
 
 > [!WARNING]
-> **Δοκιμαστική έκδοση (beta).** Δεν έχει ελεγχθεί ακόμη όλο το παιχνίδι στην οθόνη. Κράτα ένα αντίγραφο των saves σου και ανέφερε ό,τι δεις λάθος.
+> Δεν έχει ελεγχθεί ακόμη όλο το παιχνίδι στην οθόνη. Κράτα ένα αντίγραφο των saves σου και ανέφερε ό,τι δεις λάθος.
 
 > [!NOTE]
 > Η μετάφραση έγινε με **τεχνητή νοημοσύνη (κυρίως Gemini)** και αυτόματους ελέγχους, με λίγες γραμμές γραμμένες ξεχωριστά. Δεν έχει διαβαστεί ολόκληρη από άνθρωπο, οπότε θα υπάρχουν λάθη. Οι διορθώσεις είναι ευπρόσδεκτες.
@@ -60,7 +60,7 @@
 An unofficial, free **Greek translation** mod for **Stardew Valley**. It adds **Ελληνικά** to the game's languages, with Greek letters in the game's fonts.
 
 > [!WARNING]
-> **Beta.** Not all of the game has been checked on screen yet. Keep a backup of your saves and please report anything wrong.
+> Not all of the game has been checked on screen yet. Keep a backup of your saves and please report anything wrong.
 
 > [!NOTE]
 > The text was translated by **AI (mainly Gemini)** with automatic checks, plus a few separately written lines. It has not been fully proofread by a person, so expect mistakes. Corrections are welcome.
