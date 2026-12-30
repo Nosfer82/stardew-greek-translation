@@ -15,11 +15,11 @@
 | ![Σαλούν / Saloon](screenshots/7-saloon.png) | ![Δέματα / Bundles](screenshots/8-bundles.png) |
 | ![Διάλογος / Dialogue](screenshots/3-dialogue.png) | ![Γράμμα / Letter](screenshots/4-letter.png) |
 
-> [!WARNING]
-> Δεν έχει ελεγχθεί ακόμη όλο το παιχνίδι στην οθόνη. Κράτα ένα αντίγραφο των saves σου και ανέφερε ό,τι δεις λάθος.
+> [!TIP]
+> Βρήκες bug ή λάθος στο κείμενο; Επικοινώνησε μαζί μου με ένα [Issue](../../issues) ή στα σχόλια του [Nexus](https://www.nexusmods.com/stardewvalley/mods/57323). Κράτα ένα αντίγραφο των saves σου.
 
 > [!NOTE]
-> Η μετάφραση έγινε με **τεχνητή νοημοσύνη (κυρίως Gemini)** και αυτόματους ελέγχους, με λίγες γραμμές γραμμένες ξεχωριστά. Δεν έχει διαβαστεί ολόκληρη από άνθρωπο, οπότε θα υπάρχουν λάθη. Οι διορθώσεις είναι ευπρόσδεκτες.
+> Η μετάφραση έγινε με **τεχνητή νοημοσύνη (κυρίως Gemini)** και αυτόματους ελέγχους, με λίγες γραμμές γραμμένες ξεχωριστά. Μπορεί να υπάρχουν λάθη. Οι διορθώσεις είναι ευπρόσδεκτες.
 
 ## 📦 Τι περιέχει
 
@@ -41,7 +41,6 @@
 
 ## ⚠️ Γνωστά προβλήματα
 
-- Οι βασικές οθόνες ελέγχθηκαν μέσα στο παιχνίδι, αλλά όχι ακόμη τα φεστιβάλ, το ψάρεμα και τα παιχνίδια arcade.
 - Μερικά ονόματα (Joja, Junimo) δεν γράφονται παντού με τον ίδιο τρόπο.
 - Αν γυρίσεις στα αγγλικά χωρίς επανεκκίνηση, μπορεί να μείνουν κάποια ελληνικά κείμενα μέχρι να ξανανοίξεις το παιχνίδι.
 
@@ -59,11 +58,11 @@
 
 An unofficial, free **Greek translation** mod for **Stardew Valley**. It adds **Ελληνικά** to the game's languages, with Greek letters in the game's fonts.
 
-> [!WARNING]
-> Not all of the game has been checked on screen yet. Keep a backup of your saves and please report anything wrong.
+> [!TIP]
+> Found a bug or a text mistake? Get in touch through an [Issue](../../issues) or the [Nexus](https://www.nexusmods.com/stardewvalley/mods/57323) comments. Keep a backup of your saves.
 
 > [!NOTE]
-> The text was translated by **AI (mainly Gemini)** with automatic checks, plus a few separately written lines. It has not been fully proofread by a person, so expect mistakes. Corrections are welcome.
+> The text was translated by **AI (mainly Gemini)** with automatic checks, plus a few separately written lines. There may be mistakes. Corrections are welcome.
 
 **Made for:** game version **1.6.15** on Windows, with [SMAPI](https://smapi.io) 4.0 or later.
 
@@ -73,7 +72,7 @@ An unofficial, free **Greek translation** mod for **Stardew Valley**. It adds **
 
 **Uninstall:** switch the game to another language, then delete `StardewGreek` from `Mods`.
 
-**Known issues:** the main screens were checked in the game, but festivals, fishing and the arcade games were not yet; a few names are spelled inconsistently; after switching back to English some Greek may remain until you restart the game.
+**Known issues:** a few names are spelled inconsistently; after switching back to English some Greek may remain until you restart the game.
 
 ### ☕ Support
 
